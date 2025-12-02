@@ -1,8 +1,9 @@
 class Valknut < Formula
   desc "AI-powered code analysis and refactoring assistant"
   homepage "https://github.com/sibyllinesoft/valknut"
-  url "https://github.com/sibyllinesoft/valknut/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "c9692ba26c54141bfff381e0c81e5c470098bac90779125e51e282dabb59046b"
+  url "https://github.com/sibyllinesoft/valknut/archive/refs/tags/v1.3.1.tar.gz"
+  sha256 "61634f43156eecc34d935f0d2a805b29e24e2920a8d9f8dbcfbfb1e67cf0f6f2"
+  version "1.3.1"
   license "MIT"
   head "https://github.com/sibyllinesoft/valknut.git", branch: "main"
 
